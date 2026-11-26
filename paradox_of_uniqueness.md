@@ -8,4 +8,4 @@
 `2` The only single digit prime
 
 
-This also has a connection to the famous Ramanujan's Taxi Number
+This also has a connection to the famous Ramanujan's interesting Taxi Number
